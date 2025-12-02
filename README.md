@@ -1,1 +1,1 @@
-# Log-File-Analyzer
+Smart Medicine Stock Manager
